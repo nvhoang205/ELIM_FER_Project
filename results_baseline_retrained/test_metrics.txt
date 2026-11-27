@@ -1,0 +1,6 @@
+Checkpoint Epoch: 29
+Validation Macro-F1: 0.7525
+PrivateTest Accuracy: 0.8281
+PrivateTest Macro Precision: 0.8214
+PrivateTest Macro Recall: 0.6779
+PrivateTest Macro-F1: 0.7213

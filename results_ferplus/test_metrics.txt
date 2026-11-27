@@ -1,0 +1,6 @@
+========== ELIM PRIVATE TEST RESULTS ==========
+
+Accuracy        : 0.8224
+Macro Precision : 0.7720
+Macro Recall    : 0.6867
+Macro F1-score  : 0.7140
